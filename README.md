@@ -11,5 +11,5 @@ You need a Voyage AI API key (**free**):
 Alternatives:
 
 - OpenAI / Anthropic
-- Local models (sentence-transformers)
+- Local models (sentence-transformers, with GPU)
 - Cohere Embed
