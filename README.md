@@ -181,6 +181,48 @@ By building this, you have:
 4. **Vector Search** - Cosine similarity and relevance scoring
 5. **RAG Pattern** - Retrieval → Augmentation → Generation flow
 
+## Troubleshooting
+
+### Rate Limits (Voyage AI)
+Free tier has 3 requests per minute. Add delays between queries:
+```python
+import time
+time.sleep(20)  # Wait 20 seconds between queries
+```
+
+Or add payment method (still free up to 200M tokens).
+
+### Memory Issues
+For large document sets, consider:
+- Smaller chunk sizes
+- Batch processing
+- Using a proper vector DB (FAISS, Pinecone)
+
+### Poor Search Results
+Try:
+- Adjusting chunk size
+- Increasing `top_k` results
+- Better embedding model (`voyage-3` vs `voyage-3-lite`)
+- Adding metadata filtering
+
+## Next Steps
+
+**Enhancements to try:**
+- [ ] Add streaming responses
+- [ ] Implement hybrid search (keyword + semantic)
+- [ ] Add metadata filtering (search only in specific docs)
+- [ ] Cache embeddings (don't regenerate unchanged docs)
+- [ ] Re-ranking for better result ordering
+
+## Tech Stack
+
+- **Python 3.12+**
+- **Anthropic Claude** - LLM for answer generation
+- **Voyage AI** - Embedding generation
+- **NumPy** - Vector operations
+- **PyPDF** - PDF parsing
+- **UV** - Python package manager
+
 
 ## Voyage AI for embeddings
 
@@ -239,3 +281,14 @@ In summary:
 🔹 Hybrid search = combining retrieval methods.
 🔹 Re-ranking = final refinement with more accurate models.
 ✅ Together, they significantly improve the quality of responses in RAG.
+
+## License
+
+MIT
+
+## Learning Resources
+
+- [Voyage AI Docs](https://docs.voyageai.com/)
+- [Anthropic Docs](https://docs.anthropic.com/)
+- [Understanding Embeddings](https://platform.openai.com/docs/guides/embeddings)
+- [RAG Explained](https://www.anthropic.com/news/contextual-retrieval)
