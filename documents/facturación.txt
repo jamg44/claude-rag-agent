@@ -1,0 +1,13 @@
+La facturación permite generar facturas a clientes. Una factura debe tener cliente, fecha y líneas de servicio. Si el cliente no tiene NIF, la factura no se puede emitir.
+
+Cada línea de servicio debe tener un concepto, cantidad y precio unitario. El importe de cada línea se calcula multiplicando la cantidad por el precio unitario. El importe total de la factura se calcula sumando los importes de todas las líneas de servicio.
+
+Además, la factura puede incluir impuestos. El impuesto se calcula aplicando un porcentaje al importe total de la factura. El porcentaje de impuesto puede variar según el tipo de servicio o producto.
+
+La factura también puede incluir descuentos. El descuento se calcula aplicando un porcentaje al importe total de la factura antes de impuestos. El porcentaje de descuento puede variar según el cliente o el tipo de servicio.
+
+Una vez que se han calculado el importe total, los impuestos y los descuentos, se puede emitir la factura. La factura debe incluir toda esta información de manera clara y detallada para que el cliente pueda entenderla fácilmente.
+
+Las facturas no pueden ser modificadas una vez emitidas, pero pueden ser anuladas si es necesario. En caso de anulación, se debe emitir una nota de crédito para corregir la factura original.
+
+Es importante llevar un registro de todas las facturas emitidas para poder realizar un seguimiento de las ventas y los ingresos. Además, es necesario cumplir con las regulaciones fiscales y contables vigentes en cada país para evitar problemas legales.
